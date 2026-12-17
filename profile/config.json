@@ -1,0 +1,136 @@
+{
+  "username": "hurairamuzammal",
+  "displayName": "HURAIRA",
+  "fullName": "Muhammad Abu Huraira",
+  "role": "AI / ML Engineer · Fine-Tuning VLMs, RAG Systems & Flutter Apps",
+  "summaryLines": [
+    "FAST NUCES CS graduate building end-to-end AI/ML systems, fine-tuned VLMs (76.97% ScreenSpot),",
+    "clinical RAG pipelines, and cross-platform Flutter & SaaS apps from model research to production."
+  ],
+  "highlights": [
+    { "label": "ACADEMIC", "value": "BS CS · FAST NUCES (2022-2026)" },
+    { "label": "EXPERIENCE", "value": "RaftWorks · KaiRiz · GDSC FAST" },
+    { "label": "ACHIEVEMENTS", "value": "LocalCUA FYP · 22.8KB ML · 240 QA" }
+  ],
+  "location": "Lahore, Pakistan · FAST NUCES",
+  "commits": [
+    {
+      "message": "feat: fine-tuning local VLMs (LoRA / GRPO) & building AeroRAG copilot",
+      "date": "today"
+    },
+    {
+      "message": "feat: shipping minimal architectural portfolio & CS1 MAH brand system",
+      "date": "this week"
+    },
+    {
+      "message": "ship: LocalCUA (76.97% ScreenSpot), FieldQuote SaaS & Notlyfe E2EE",
+      "date": "2026"
+    },
+    {
+      "message": "init: started BS Computer Science at FAST NUCES, Lahore",
+      "date": "2022"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "PyTorch", "slug": "pytorch" },
+    { "name": "Hugging Face", "slug": "huggingface" },
+    { "name": "FastAPI", "slug": "fastapi" },
+    { "name": "LangChain", "slug": "langchain" },
+    { "name": "Google Gemini", "slug": "googlegemini" },
+    { "name": "Ollama", "slug": "ollama" },
+    { "name": "Flutter", "slug": "flutter" },
+    { "name": "Dart", "slug": "dart" },
+    { "name": "React", "slug": "react" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "Supabase", "slug": "supabase" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Linux", "slug": "linux" }
+  ],
+  "projects": [
+    {
+      "name": "LocalCUA",
+      "subtitle": "VLM Agent · 76.97%",
+      "url": "https://github.com/hurairamuzammal/localcua",
+      "icon": "assets/projects/localcua.png",
+      "tooltip": "100% offline desktop Computer Use Agent fine-tuned on Qwen3-VL-8B (76.97% ScreenSpot, LoRA & GRPO)."
+    },
+    {
+      "name": "FieldQuote",
+      "subtitle": "LLM Quoting SaaS",
+      "url": "https://github.com/hurairamuzammal/Field-Quote",
+      "icon": "assets/projects/fieldquote.png",
+      "tooltip": "AI-powered field-service quoting SaaS with Supabase, Stripe billing, and multi-provider LLM APIs."
+    },
+    {
+      "name": "Medical RAG",
+      "subtitle": "Clinical FAISS RAG",
+      "url": "https://github.com/hurairamuzammal/NLP-RAG-medical-LLM",
+      "icon": "assets/projects/medicalrag.png",
+      "tooltip": "Grounded clinical RAG pipeline combining dense vector retrieval with strict refusal gates."
+    },
+    {
+      "name": "Notlyfe",
+      "subtitle": "E2EE Flutter Suite",
+      "url": "https://github.com/hurairamuzammal/Notlyfe-Student-Oragnizer",
+      "icon": "assets/projects/notlyfe.png",
+      "tooltip": "Open-source AES-256 encrypted offline-first Flutter workspace for Android, Linux & Windows."
+    },
+    {
+      "name": "Cricket World",
+      "subtitle": "22.8KB On-Device ML",
+      "url": "https://github.com/hurairamuzammal/Cricket-world",
+      "icon": "assets/projects/cricketworld.png",
+      "tooltip": "Live cricket analytics app with 22.8 KB quantized TFLite/ONNX win-prediction models (80.7% accuracy)."
+    },
+    {
+      "name": "WiFi Sync",
+      "subtitle": "Multi-Device Hub",
+      "url": "https://github.com/hurairamuzammal/WiFi-Sync",
+      "icon": "assets/projects/wifisync.png",
+      "tooltip": "Private cross-platform clipboard sync & device hub bridging Android, Linux systemd, and Windows."
+    },
+    {
+      "name": "Lumen",
+      "subtitle": "C11 + GTK 4 Linux",
+      "url": "https://github.com/hurairamuzammal/linux-lumen",
+      "icon": "assets/projects/lumen.png",
+      "tooltip": "Privacy-first native Linux digital wellbeing & battery telemetry suite (~32 KB C11 + GTK 4)."
+    },
+    {
+      "name": "Health Max",
+      "subtitle": "Flutter Activity",
+      "url": "https://github.com/hurairamuzammal/Flutter-Projects-Collection",
+      "icon": "assets/projects/healthmax.png",
+      "tooltip": "Cross-platform health & activity tracker with Health Connect, Firebase, and Android widgets."
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "sub": "Live Site",
+      "url": "https://portfolio-m-abu-huraira.vercel.app/",
+      "slug": "vercel"
+    },
+    {
+      "label": "GitHub",
+      "sub": "@hurairamuzammal",
+      "url": "https://github.com/hurairamuzammal",
+      "slug": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "sub": "Connect",
+      "url": "https://www.linkedin.com/in/muhammad-abu-huraira-a44a60248/",
+      "slug": "linkedin"
+    },
+    {
+      "label": "Email",
+      "sub": "huraira.eqeel",
+      "url": "mailto:huraira.eqeel@gmail.com",
+      "slug": "gmail"
+    }
+  ]
+}
