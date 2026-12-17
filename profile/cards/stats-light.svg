@@ -20,7 +20,7 @@
     <rect class="blk sq" x="86" y="156" width="42" height="12" rx="3" fill="#7CC4FA" style="animation-delay:0.24s"/>
     <rect class="blk sq" x="86" y="140" width="42" height="12" rx="3" fill="#2B7DE9" style="animation-delay:0.30s"/>
     <rect class="blk sq" x="86" y="124" width="42" height="12" rx="3" fill="#2B7DE9" style="animation-delay:0.36s"/>
-    <text class="num mono" x="107" y="114" text-anchor="middle" font-size="15" fill="#1b1c1e" style="animation-delay:0.52s">326</text>
+    <text class="num mono" x="107" y="114" text-anchor="middle" font-size="15" fill="#1b1c1e" style="animation-delay:0.52s">327</text>
     <text x="107" y="262" text-anchor="middle" class="mono" font-size="11" letter-spacing="1.2" fill="#666666">COMMITS</text>
     <rect class="blk sq" x="190" y="220" width="42" height="12" rx="3" fill="#9ED0FD" style="animation-delay:0.14s"/>
     <rect class="blk sq" x="190" y="204" width="42" height="12" rx="3" fill="#7CC4FA" style="animation-delay:0.20s"/>

@@ -396,12 +396,12 @@
     <rect class="hsq sq" x="1218" y="143" width="18" height="18" rx="4" fill="#242629" style="animation-delay:1.32s"/>
     <rect class="hsq sq" x="1218" y="166" width="18" height="18" rx="4" fill="#242629" style="animation-delay:1.34s"/>
     <rect class="hsq sq" x="1218" y="189" width="18" height="18" rx="4" fill="#242629" style="animation-delay:1.35s"/>
-    <rect class="hsq sq" x="1218" y="212" width="18" height="18" rx="4" fill="#1B3552" style="animation-delay:1.37s"/>
+    <rect class="hsq sq" x="1218" y="212" width="18" height="18" rx="4" fill="#26548A" style="animation-delay:1.37s"/>
 
     <line x1="36" y1="244" x2="1244" y2="244" stroke="#2d3035" stroke-width="1"/>
     
       <text x="237.33333333333334" y="264" text-anchor="middle" class="mono" font-size="11" letter-spacing="1.6" fill="#9c9fa6">TOTAL CONTRIBUTIONS</text>
-      <text x="237.33333333333334" y="289" text-anchor="middle" class="mono" font-size="20" fill="#f5f5f5">357</text>
+      <text x="237.33333333333334" y="289" text-anchor="middle" class="mono" font-size="20" fill="#f5f5f5">358</text>
       <text x="237.33333333333334" y="306" text-anchor="middle" class="mono" font-size="10.5" fill="#9c9fa6">LAST 12 MONTHS</text>
     
 
