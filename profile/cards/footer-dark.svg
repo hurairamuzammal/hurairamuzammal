@@ -4,19 +4,6 @@
     .mono { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
     .sq { transform-box: fill-box; transform-origin: center; }
     
-    .fsq { animation: fillBar 11s cubic-bezier(0.23,1,0.32,1) infinite; }
-    .done { animation: doneFade 11s cubic-bezier(0.23,1,0.32,1) infinite; }
-    @keyframes fillBar {
-      0%, 5% { opacity: 0; transform: scale(0.4); }
-      14%, 82% { opacity: 1; transform: scale(1); }
-      92%, 100% { opacity: 0; transform: scale(0.5); }
-    }
-    @keyframes doneFade {
-      0%, 26% { opacity: 0; }
-      34%, 84% { opacity: 1; }
-      92%, 100% { opacity: 0; }
-    }
-  
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
     }

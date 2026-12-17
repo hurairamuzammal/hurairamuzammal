@@ -4,24 +4,6 @@
     .mono { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
     .sq { transform-box: fill-box; transform-origin: center; }
     
-    .branch {
-      stroke-dasharray: 200;
-      animation: drawLine 12s cubic-bezier(0.23,1,0.32,1) infinite;
-    }
-    .row {
-      animation: rowCycle 12s cubic-bezier(0.23,1,0.32,1) infinite;
-    }
-    @keyframes drawLine {
-      0%, 3% { stroke-dashoffset: 200; }
-      22%, 85% { stroke-dashoffset: 0; }
-      94%, 100% { stroke-dashoffset: 200; }
-    }
-    @keyframes rowCycle {
-      0%, 5% { opacity: 0; transform: translateY(8px); }
-      14%, 84% { opacity: 1; transform: translateY(0); }
-      93%, 100% { opacity: 0; transform: translateY(-4px); }
-    }
-  
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
     }

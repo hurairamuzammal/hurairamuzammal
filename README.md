@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src=".github/workflows/github.gif" alt="GitHub Workflow GIF" width="100%" />
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hurairamuzammal&label=Profile%20views&color=7CC4FA&style=flat-square" alt="Profile Views" />
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" />

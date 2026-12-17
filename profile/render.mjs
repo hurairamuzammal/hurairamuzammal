@@ -309,25 +309,7 @@ async function renderAbout(config, theme) {
   });
 
   const fontCss = await getSubsetFontCss(textPool);
-  const extraCss = `
-    .branch {
-      stroke-dasharray: 200;
-      animation: drawLine 12s cubic-bezier(0.23,1,0.32,1) infinite;
-    }
-    .row {
-      animation: rowCycle 12s cubic-bezier(0.23,1,0.32,1) infinite;
-    }
-    @keyframes drawLine {
-      0%, 3% { stroke-dashoffset: 200; }
-      22%, 85% { stroke-dashoffset: 0; }
-      94%, 100% { stroke-dashoffset: 200; }
-    }
-    @keyframes rowCycle {
-      0%, 5% { opacity: 0; transform: translateY(8px); }
-      14%, 84% { opacity: 1; transform: translateY(0); }
-      93%, 100% { opacity: 0; transform: translateY(-4px); }
-    }
-  `;
+  const extraCss = '';
 
   const body = `
     <text x="36" y="38" class="mono" font-size="12" letter-spacing="1.8" fill="${theme.muted}">FIG. 02 / GIT LOG --GRAPH</text>
@@ -377,16 +359,7 @@ async function renderStack(config, theme) {
   });
 
   const fontCss = await getSubsetFontCss(textPool);
-  const extraCss = `
-    .tile {
-      animation: tilePop 12s cubic-bezier(0.23,1,0.32,1) infinite;
-    }
-    @keyframes tilePop {
-      0%, 4% { opacity: 0; transform: scale(0.85); }
-      12%, 84% { opacity: 1; transform: scale(1); }
-      93%, 100% { opacity: 0; transform: scale(0.88); }
-    }
-  `;
+  const extraCss = '';
 
   const body = `
     <text x="36" y="38" class="mono" font-size="12" letter-spacing="1.8" fill="${theme.muted}">FIG. 03 / CORE STACK</text>
@@ -445,20 +418,7 @@ async function renderStats(data, theme) {
   });
 
   const fontCss = await getSubsetFontCss(textPool);
-  const extraCss = `
-    .blk { animation: dropIn 12s cubic-bezier(0.23,1,0.32,1) infinite; }
-    .num { font-family: 'JBMono', monospace; animation: numFade 12s cubic-bezier(0.23,1,0.32,1) infinite; }
-    @keyframes dropIn {
-      0%, 4% { opacity: 0; transform: translateY(-16px); }
-      12%, 84% { opacity: 1; transform: translateY(0); }
-      93%, 100% { opacity: 0; transform: translateY(6px); }
-    }
-    @keyframes numFade {
-      0%, 8% { opacity: 0; }
-      16%, 84% { opacity: 1; }
-      93%, 100% { opacity: 0; }
-    }
-  `;
+  const extraCss = `.num { font-family: 'JBMono', monospace; }`;
 
   const sampleTag = data.isSample
     ? `<text x="${W - 30}" y="38" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.2" fill="${theme.muted}">SAMPLE DATA</text>`
@@ -520,14 +480,7 @@ async function renderLanguages(data, theme) {
   });
 
   const fontCss = await getSubsetFontCss(textPool);
-  const extraCss = `
-    .lcell { animation: cellPop 12s cubic-bezier(0.23,1,0.32,1) infinite; }
-    @keyframes cellPop {
-      0%, 3% { opacity: 0; transform: scale(0.4); }
-      10%, 84% { opacity: 1; transform: scale(1); }
-      93%, 100% { opacity: 0; transform: scale(0.5); }
-    }
-  `;
+  const extraCss = '';
 
   const body = `
     <text x="30" y="38" class="mono" font-size="12" letter-spacing="1.8" fill="${theme.muted}">FIG. 05 / LANGUAGES</text>
@@ -671,15 +624,7 @@ async function renderProjectCard(proj, idx, theme) {
   const fontCss = await getSubsetFontCss(textPool);
 
   const clipId = `pclip-${idx}`;
-  const delay = (idx * 0.14).toFixed(2);
-  const extraCss = `
-    .ptile { animation: ptPop 12s cubic-bezier(0.23,1,0.32,1) infinite; animation-delay: ${delay}s; }
-    @keyframes ptPop {
-      0%, 4% { opacity: 0; transform: scale(0.92); }
-      12%, 85% { opacity: 1; transform: scale(1); }
-      94%, 100% { opacity: 0; transform: scale(0.94); }
-    }
-  `;
+  const extraCss = '';
 
   const body = `
     <defs>
@@ -743,20 +688,7 @@ async function renderFooter(theme) {
   }
 
   const fontCss = await getSubsetFontCss('$ git push origin mainEverything up-to-date');
-  const extraCss = `
-    .fsq { animation: fillBar 11s cubic-bezier(0.23,1,0.32,1) infinite; }
-    .done { animation: doneFade 11s cubic-bezier(0.23,1,0.32,1) infinite; }
-    @keyframes fillBar {
-      0%, 5% { opacity: 0; transform: scale(0.4); }
-      14%, 82% { opacity: 1; transform: scale(1); }
-      92%, 100% { opacity: 0; transform: scale(0.5); }
-    }
-    @keyframes doneFade {
-      0%, 26% { opacity: 0; }
-      34%, 84% { opacity: 1; }
-      92%, 100% { opacity: 0; }
-    }
-  `;
+  const extraCss = '';
 
   const body = `
     <text x="36" y="56" class="mono" font-size="14" fill="${theme.fg}">$ git push origin main</text>
@@ -813,6 +745,12 @@ async function main() {
 
   // Generate centralized GitHub README.md
   const readme = `<div align="center">
+
+<img src=".github/workflows/github.gif" alt="GitHub Workflow GIF" width="100%" />
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=${config.username}&label=Profile%20views&color=7CC4FA&style=flat-square" alt="Profile Views" />
+</p>
 
 ${pictureTag('header', `${config.fullName} - ${config.role}`, '100%')}
 
