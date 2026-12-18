@@ -1,54 +1,34 @@
 <div align="center">
 
-<img src=".github/workflows/github.gif" alt="GitHub Workflow GIF" width="100%" />
+<img src=".github/workflows/github.gif" alt="GitHub Banner" width="100%" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hurairamuzammal&label=Profile%20views&color=7CC4FA&style=flat-square" alt="Profile Views" />
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" />
-  <img alt="Muhammad Abu Huraira - AI / ML Engineer · Fine-Tuning VLMs, RAG Systems &amp; Flutter Apps" src="profile/cards/header-dark.svg" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg" />
-  <img alt="About - git log timeline" src="profile/cards/about-dark.svg" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" />
-  <img alt="Core Technology Stack" src="profile/cards/stack-dark.svg" width="100%" />
-</picture>
+<br />
 
 <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg" />
-  <img alt="GitHub Stats" src="profile/cards/stats-dark.svg" width="49%" />
-</picture>
-  &nbsp;
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg" />
-  <img alt="Top Languages" src="profile/cards/languages-dark.svg" width="49%" />
-</picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/assets/logo-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/assets/logo-light.svg" />
+    <img src="profile/assets/logo-dark.svg" alt="MAH Logo" height="40" />
+  </picture>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg" />
-  <img alt="Daily Contribution Heatmap and Streak" src="profile/cards/streak-dark.svg" width="100%" />
-</picture>
+<h1 align="center">Muhammad Abu Huraira</h1>
+<p align="center"><b>AI / ML Engineer · Fine-Tuning VLMs, RAG Systems &amp; Flutter Apps</b><br /><sub>Lahore, Pakistan · BS CS, FAST NUCES (2022-2026)</sub></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg" />
-  <img alt="Featured Projects and Platforms" src="profile/cards/projects-heading-dark.svg" width="100%" />
-</picture>
+<p align="center">
+  I build end-to-end <b>AI/ML systems</b>, <b>grounded RAG pipelines</b>, and <b>cross-platform Flutter &amp; SaaS products</b>. My work spans fine-tuning <b>LocalCUA</b> (Qwen3-VL-8B with LoRA &amp; GRPO to <b>76.97% ScreenSpot</b>), delivering <b>FieldQuote</b> and <b>RaftWorks Health</b> at RaftWorks (240 QA defects &amp; RLS audits), quantizing on-device ML models to <b>22.8 KB</b> for <b>Cricket World</b>, and shipping encrypted apps like <b>Notlyfe</b>, <b>WiFi Sync</b>, and <b>Lumen</b>.
+</p>
+
+<p align="center">
+  <a href="https://portfolio-m-abu-huraira.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-2B7DE9?style=flat-square&labelColor=555555&logo=vercel&logoColor=7CC4FA" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-abu-huraira-a44a60248/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2B7DE9?style=flat-square&labelColor=555555&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzdDQzRGQSI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMDEtMi4wNjMtMi4wNjUgMi4wNjQgMi4wNjQgMCAxMTIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+  <a href="mailto:huraira.eqeel@gmail.com"><img src="https://img.shields.io/badge/Email-huraira.eqeel%40gmail.com-2B7DE9?style=flat-square&labelColor=555555&logo=gmail&logoColor=7CC4FA" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=hurairamuzammal&label=Profile%20views&color=2B7DE9&style=flat-square" alt="Profile Views" />
+</p>
+
+---
+
+### Featured Projects
 
 <p align="center">
   <a href="https://github.com/hurairamuzammal/localcua" title="100% offline desktop Computer Use Agent fine-tuned on Qwen3-VL-8B (76.97% ScreenSpot, LoRA &amp; GRPO)."><picture>
@@ -101,36 +81,44 @@
 </picture></a>
 </p>
 
+---
+
+### Tech Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" />
+  <img alt="Core Technology Stack" src="profile/cards/stack-dark.svg" width="100%" />
+</picture>
+
+---
+
+### Stats &amp; Activity
+
 <p align="center">
-  <a href="https://portfolio-m-abu-huraira.vercel.app/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-0-light.svg" />
-  <img alt="Portfolio" src="profile/cards/link-0-dark.svg" width="23.5%" />
-</picture></a>
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg" />
+  <img alt="GitHub Stats" src="profile/cards/stats-dark.svg" width="49%" />
+</picture>
   &nbsp;
-  <a href="https://github.com/hurairamuzammal"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" />
-  <img alt="GitHub" src="profile/cards/link-1-dark.svg" width="23.5%" />
-</picture></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/muhammad-abu-huraira-a44a60248/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg" />
-  <img alt="LinkedIn" src="profile/cards/link-2-dark.svg" width="23.5%" />
-</picture></a>
-  &nbsp;
-  <a href="mailto:huraira.eqeel@gmail.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" />
-  <img alt="Email" src="profile/cards/link-3-dark.svg" width="23.5%" />
-</picture></a>
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg" />
+  <img alt="Top Languages" src="profile/cards/languages-dark.svg" width="49%" />
+</picture>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg" />
-  <img alt="git push origin main - Everything up-to-date" src="profile/cards/footer-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hurairamuzammal/hurairamuzammal/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hurairamuzammal/hurairamuzammal/output/snake-light.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/hurairamuzammal/hurairamuzammal/output/snake-dark.svg" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-summary-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-summary-light.svg" />
+  <img alt="Contribution Totals and Streaks" src="profile/cards/streak-summary-dark.svg" width="100%" />
 </picture>
 
 </div>
