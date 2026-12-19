@@ -141,8 +141,33 @@ function wrapSvg(w, h, theme, fontCss, body, { bordered = true, topAccent = fals
 `;
 }
 
-// Featured Projects are rendered directly in README.md as clean, large PNG icons
-// with hover tooltips (no double borders or outer card shells).
+// ==========================================
+// PROJECT ICON (106 x 120) - Borderless large rounded icon + single clean title
+// ==========================================
+async function renderProjectIcon(proj, idx, theme) {
+  const W = 106;
+  const H = 120;
+  const iconSize = 92;
+  const iconX = (W - iconSize) / 2;
+  const iconY = 2;
+  const iconBuf = await fs.readFile(path.join(ROOT, proj.icon));
+  const iconB64 = iconBuf.toString('base64');
+
+  const fontCss = await getSubsetFontCss(proj.name);
+  const clipId = `pclip-${idx}`;
+
+  const body = `
+    <defs>
+      <clipPath id="${clipId}">
+        <rect x="${iconX}" y="${iconY}" width="${iconSize}" height="${iconSize}" rx="22"/>
+      </clipPath>
+    </defs>
+    <image href="data:image/png;base64,${iconB64}" x="${iconX}" y="${iconY}" width="${iconSize}" height="${iconSize}" clip-path="url(#${clipId})" preserveAspectRatio="xMidYMid slice"/>
+    <text x="${W / 2}" y="113" text-anchor="middle" class="mono" font-size="11.5" fill="${theme.fg}">${esc(proj.name)}</text>
+  `;
+
+  return wrapSvg(W, H, theme, fontCss, body, { bordered: false });
+}
 
 // ==========================================
 // TECH STACK (1280 x 214) - 2x8 Transparent grid with subtle blue icon wells
@@ -376,6 +401,10 @@ async function main() {
       [`streak-summary-${mode}.svg`]: await renderStreakSummary(data, theme)
     };
 
+    for (let i = 0; i < config.projects.length; i++) {
+      files[`project-${i}-${mode}.svg`] = await renderProjectIcon(config.projects[i], i, theme);
+    }
+
     for (const [fname, svg] of Object.entries(files)) {
       await fs.writeFile(path.join(CARDS_DIR, fname), svg, 'utf8');
     }
@@ -422,11 +451,11 @@ async function main() {
 
 <p align="center">
   ${config.projects
-    .map((p) => {
+    .map((p, i) => {
       const tip = esc(`${p.name} - ${p.subtitle}: ${p.tooltip}`);
-      return `<a href="${p.url}" title="${tip}"><img src="${p.icon}" width="80" height="80" alt="${esc(p.name)}" title="${tip}" /></a>`;
+      return `<a href="${p.url}" title="${tip}">${pictureTag(`project-${i}`, p.name, '11.5%')}</a>`;
     })
-    .join('\n  &nbsp;&nbsp;&nbsp;\n  ')}
+    .join('\n  &nbsp;\n  ')}
 </p>
 
 ---
@@ -457,7 +486,7 @@ ${pictureTag('streak-summary', 'Contribution Totals and Streaks', '100%')}
 `;
 
   await fs.writeFile(path.join(ROOT, 'README.md'), readme, 'utf8');
-  console.log(`Rendered ${Object.keys(THEMES).length * 4} polished transparent SVG cards and README.md (${data.isSample ? 'sample data' : 'live data'}).`);
+  console.log(`Rendered ${Object.keys(THEMES).length * 12} clean transparent SVG cards and README.md (${data.isSample ? 'sample data' : 'live data'}).`);
 }
 
 main().catch((err) => {
