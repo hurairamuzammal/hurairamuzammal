@@ -18,7 +18,7 @@
     <rect x="82" y="142" width="42" height="12" rx="3" fill="#7CC4FA"/>
     <rect x="82" y="126" width="42" height="12" rx="3" fill="#2B7DE9"/>
     <rect x="82" y="110" width="42" height="12" rx="3" fill="#2B7DE9"/>
-    <text x="103" y="100" text-anchor="middle" class="mono" font-size="15" fill="#1f2328">330</text>
+    <text x="103" y="100" text-anchor="middle" class="mono" font-size="15" fill="#1f2328">331</text>
     <text x="103" y="248" text-anchor="middle" class="mono" font-size="11" letter-spacing="1.2" fill="#656d76">COMMITS</text>
     <rect x="188" y="206" width="42" height="12" rx="3" fill="#9ED0FD"/>
     <rect x="188" y="190" width="42" height="12" rx="3" fill="#7CC4FA"/>
