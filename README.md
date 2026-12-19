@@ -29,56 +29,26 @@
 ---
 
 ### Featured Projects
+<sub>Hover any icon for details - click to open the repository</sub>
+
+<br />
 
 <p align="center">
-  <a href="https://github.com/hurairamuzammal/localcua" title="100% offline desktop Computer Use Agent fine-tuned on Qwen3-VL-8B (76.97% ScreenSpot, LoRA &amp; GRPO)."><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-0-light.svg" />
-  <img alt="LocalCUA" src="profile/cards/project-0-dark.svg" width="23.5%" />
-</picture></a>
-  &nbsp;
-  <a href="https://github.com/hurairamuzammal/Field-Quote" title="AI-powered field-service quoting SaaS with Supabase, Stripe billing, and multi-provider LLM APIs."><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
-  <img alt="FieldQuote" src="profile/cards/project-1-dark.svg" width="23.5%" />
-</picture></a>
-  &nbsp;
-  <a href="https://github.com/hurairamuzammal/NLP-RAG-medical-LLM" title="Grounded clinical RAG pipeline combining dense vector retrieval with strict refusal gates."><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
-  <img alt="Medical RAG" src="profile/cards/project-2-dark.svg" width="23.5%" />
-</picture></a>
-  &nbsp;
-  <a href="https://github.com/hurairamuzammal/Notlyfe-Student-Oragnizer" title="Open-source AES-256 encrypted offline-first Flutter workspace for Android, Linux &amp; Windows."><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
-  <img alt="Notlyfe" src="profile/cards/project-3-dark.svg" width="23.5%" />
-</picture></a>
-</p>
-<p align="center">
-  <a href="https://github.com/hurairamuzammal/Cricket-world" title="Live cricket analytics app with 22.8 KB quantized TFLite/ONNX win-prediction models (80.7% accuracy)."><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" />
-  <img alt="Cricket World" src="profile/cards/project-4-dark.svg" width="23.5%" />
-</picture></a>
-  &nbsp;
-  <a href="https://github.com/hurairamuzammal/WiFi-Sync" title="Private cross-platform clipboard sync &amp; device hub bridging Android, Linux systemd, and Windows."><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-5-light.svg" />
-  <img alt="WiFi Sync" src="profile/cards/project-5-dark.svg" width="23.5%" />
-</picture></a>
-  &nbsp;
-  <a href="https://github.com/hurairamuzammal/linux-lumen" title="Privacy-first native Linux digital wellbeing &amp; battery telemetry suite (~32 KB C11 + GTK 4)."><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-6-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-6-light.svg" />
-  <img alt="Lumen" src="profile/cards/project-6-dark.svg" width="23.5%" />
-</picture></a>
-  &nbsp;
-  <a href="https://github.com/hurairamuzammal/Flutter-Projects-Collection" title="Cross-platform health &amp; activity tracker with Health Connect, Firebase, and Android widgets."><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-7-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-7-light.svg" />
-  <img alt="Health Max" src="profile/cards/project-7-dark.svg" width="23.5%" />
-</picture></a>
+  <a href="https://github.com/hurairamuzammal/localcua" title="LocalCUA - VLM Agent · 76.97%: 100% offline desktop Computer Use Agent fine-tuned on Qwen3-VL-8B (76.97% ScreenSpot, LoRA &amp; GRPO)."><img src="assets/projects/localcua.png" width="80" height="80" alt="LocalCUA" title="LocalCUA - VLM Agent · 76.97%: 100% offline desktop Computer Use Agent fine-tuned on Qwen3-VL-8B (76.97% ScreenSpot, LoRA &amp; GRPO)." /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/hurairamuzammal/Field-Quote" title="FieldQuote - LLM Quoting SaaS: AI-powered field-service quoting SaaS with Supabase, Stripe billing, and multi-provider LLM APIs."><img src="assets/projects/fieldquote.png" width="80" height="80" alt="FieldQuote" title="FieldQuote - LLM Quoting SaaS: AI-powered field-service quoting SaaS with Supabase, Stripe billing, and multi-provider LLM APIs." /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/hurairamuzammal/NLP-RAG-medical-LLM" title="Medical RAG - Clinical FAISS RAG: Grounded clinical RAG pipeline combining dense vector retrieval with strict refusal gates."><img src="assets/projects/medicalrag.png" width="80" height="80" alt="Medical RAG" title="Medical RAG - Clinical FAISS RAG: Grounded clinical RAG pipeline combining dense vector retrieval with strict refusal gates." /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/hurairamuzammal/Notlyfe-Student-Oragnizer" title="Notlyfe - E2EE Flutter Suite: Open-source AES-256 encrypted offline-first Flutter workspace for Android, Linux &amp; Windows."><img src="assets/projects/notlyfe.png" width="80" height="80" alt="Notlyfe" title="Notlyfe - E2EE Flutter Suite: Open-source AES-256 encrypted offline-first Flutter workspace for Android, Linux &amp; Windows." /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/hurairamuzammal/Cricket-world" title="Cricket World - 22.8KB On-Device ML: Live cricket analytics app with 22.8 KB quantized TFLite/ONNX win-prediction models (80.7% accuracy)."><img src="assets/projects/cricketworld.png" width="80" height="80" alt="Cricket World" title="Cricket World - 22.8KB On-Device ML: Live cricket analytics app with 22.8 KB quantized TFLite/ONNX win-prediction models (80.7% accuracy)." /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/hurairamuzammal/WiFi-Sync" title="WiFi Sync - Multi-Device Hub: Private cross-platform clipboard sync &amp; device hub bridging Android, Linux systemd, and Windows."><img src="assets/projects/wifisync.png" width="80" height="80" alt="WiFi Sync" title="WiFi Sync - Multi-Device Hub: Private cross-platform clipboard sync &amp; device hub bridging Android, Linux systemd, and Windows." /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/hurairamuzammal/linux-lumen" title="Lumen - C11 + GTK 4 Linux: Privacy-first native Linux digital wellbeing &amp; battery telemetry suite (~32 KB C11 + GTK 4)."><img src="assets/projects/lumen.png" width="80" height="80" alt="Lumen" title="Lumen - C11 + GTK 4 Linux: Privacy-first native Linux digital wellbeing &amp; battery telemetry suite (~32 KB C11 + GTK 4)." /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/hurairamuzammal/Flutter-Projects-Collection" title="Health Max - Flutter Activity: Cross-platform health &amp; activity tracker with Health Connect, Firebase, and Android widgets."><img src="assets/projects/healthmax.png" width="80" height="80" alt="Health Max" title="Health Max - Flutter Activity: Cross-platform health &amp; activity tracker with Health Connect, Firebase, and Android widgets." /></a>
 </p>
 
 ---

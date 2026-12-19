@@ -141,37 +141,8 @@ function wrapSvg(w, h, theme, fontCss, body, { bordered = true, topAccent = fals
 `;
 }
 
-// ==========================================
-// PROJECT TILE (305 x 146) - Transparent bg, subtle blue architectural polish
-// ==========================================
-async function renderProjectCard(proj, idx, theme) {
-  const W = 305;
-  const H = 146;
-  const iconBuf = await fs.readFile(path.join(ROOT, proj.icon));
-  const iconB64 = iconBuf.toString('base64');
-
-  const textPool = `${proj.name}${proj.subtitle}`;
-  const fontCss = await getSubsetFontCss(textPool);
-  const clipId = `pclip-${idx}`;
-
-  const body = `
-    <defs>
-      <clipPath id="${clipId}">
-        <rect x="${W / 2 - 28}" y="22" width="56" height="56" rx="14"/>
-      </clipPath>
-    </defs>
-    <!-- Subtle top blue accent notch + corner indicator square -->
-    <rect x="${W / 2 - 18}" y="0" width="36" height="3" rx="1.5" fill="${theme.accentSoft}"/>
-    <rect x="${W - 22}" y="14" width="7" height="7" rx="2" fill="${theme.squares[3]}"/>
-    <!-- Subtle tinted halo around real project icon -->
-    <rect x="${W / 2 - 33}" y="17" width="66" height="66" rx="17" fill="${theme.iconTint}" stroke="${theme.iconRing}" stroke-width="1"/>
-    <image href="data:image/png;base64,${iconB64}" x="${W / 2 - 28}" y="22" width="56" height="56" clip-path="url(#${clipId})" preserveAspectRatio="xMidYMid slice"/>
-    <text x="${W / 2}" y="106" text-anchor="middle" class="mono" font-size="14" fill="${theme.fg}">${esc(proj.name)}</text>
-    <text x="${W / 2}" y="127" text-anchor="middle" class="mono" font-size="11" fill="${theme.muted}">${esc(proj.subtitle)}</text>
-  `;
-
-  return wrapSvg(W, H, theme, fontCss, body, { bordered: true });
-}
+// Featured Projects are rendered directly in README.md as clean, large PNG icons
+// with hover tooltips (no double borders or outer card shells).
 
 // ==========================================
 // TECH STACK (1280 x 214) - 2x8 Transparent grid with subtle blue icon wells
@@ -405,10 +376,6 @@ async function main() {
       [`streak-summary-${mode}.svg`]: await renderStreakSummary(data, theme)
     };
 
-    for (let i = 0; i < config.projects.length; i++) {
-      files[`project-${i}-${mode}.svg`] = await renderProjectCard(config.projects[i], i, theme);
-    }
-
     for (const [fname, svg] of Object.entries(files)) {
       await fs.writeFile(path.join(CARDS_DIR, fname), svg, 'utf8');
     }
@@ -449,18 +416,17 @@ async function main() {
 ---
 
 ### Featured Projects
+<sub>Hover any icon for details - click to open the repository</sub>
+
+<br />
 
 <p align="center">
   ${config.projects
-    .slice(0, 4)
-    .map((p, i) => `<a href="${p.url}" title="${esc(p.tooltip)}">${pictureTag(`project-${i}`, p.name, '23.5%')}</a>`)
-    .join('\n  &nbsp;\n  ')}
-</p>
-<p align="center">
-  ${config.projects
-    .slice(4, 8)
-    .map((p, i) => `<a href="${p.url}" title="${esc(p.tooltip)}">${pictureTag(`project-${i + 4}`, p.name, '23.5%')}</a>`)
-    .join('\n  &nbsp;\n  ')}
+    .map((p) => {
+      const tip = esc(`${p.name} - ${p.subtitle}: ${p.tooltip}`);
+      return `<a href="${p.url}" title="${tip}"><img src="${p.icon}" width="80" height="80" alt="${esc(p.name)}" title="${tip}" /></a>`;
+    })
+    .join('\n  &nbsp;&nbsp;&nbsp;\n  ')}
 </p>
 
 ---
@@ -491,7 +457,7 @@ ${pictureTag('streak-summary', 'Contribution Totals and Streaks', '100%')}
 `;
 
   await fs.writeFile(path.join(ROOT, 'README.md'), readme, 'utf8');
-  console.log(`Rendered ${Object.keys(THEMES).length * 12} polished transparent SVG cards and README.md (${data.isSample ? 'sample data' : 'live data'}).`);
+  console.log(`Rendered ${Object.keys(THEMES).length * 4} polished transparent SVG cards and README.md (${data.isSample ? 'sample data' : 'live data'}).`);
 }
 
 main().catch((err) => {
