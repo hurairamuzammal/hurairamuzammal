@@ -52,6 +52,7 @@
   "projects": [
     {
       "name": "LocalCUA",
+      "group": "top",
       "subtitle": "VLM Agent · 76.97%",
       "url": "https://github.com/hurairamuzammal/localcua",
       "icon": "assets/projects/localcua.png",
@@ -59,6 +60,7 @@
     },
     {
       "name": "FieldQuote",
+      "group": "top",
       "subtitle": "LLM Quoting SaaS",
       "url": "https://github.com/hurairamuzammal/Field-Quote",
       "icon": "assets/projects/fieldquote.png",
@@ -66,6 +68,7 @@
     },
     {
       "name": "Medical RAG",
+      "group": "top",
       "subtitle": "Clinical FAISS RAG",
       "url": "https://github.com/hurairamuzammal/NLP-RAG-medical-LLM",
       "icon": "assets/projects/medicalrag.png",
@@ -73,6 +76,7 @@
     },
     {
       "name": "Notlyfe",
+      "group": "top",
       "subtitle": "E2EE Flutter Suite",
       "url": "https://github.com/hurairamuzammal/Notlyfe-Student-Oragnizer",
       "icon": "assets/projects/notlyfe.png",
@@ -80,6 +84,7 @@
     },
     {
       "name": "Cricket World",
+      "group": "top",
       "subtitle": "22.8KB On-Device ML",
       "url": "https://github.com/hurairamuzammal/Cricket-world",
       "icon": "assets/projects/cricketworld.png",
@@ -87,6 +92,7 @@
     },
     {
       "name": "WiFi Sync",
+      "group": "utility",
       "subtitle": "Multi-Device Hub",
       "url": "https://github.com/hurairamuzammal/WiFi-Sync",
       "icon": "assets/projects/wifisync.png",
@@ -94,6 +100,7 @@
     },
     {
       "name": "Lumen",
+      "group": "utility",
       "subtitle": "C11 + GTK 4 Linux",
       "url": "https://github.com/hurairamuzammal/linux-lumen",
       "icon": "assets/projects/lumen.png",
@@ -101,6 +108,7 @@
     },
     {
       "name": "Health Max",
+      "group": "utility",
       "subtitle": "Flutter Activity",
       "url": "https://github.com/hurairamuzammal/Flutter-Projects-Collection",
       "icon": "assets/projects/healthmax.png",

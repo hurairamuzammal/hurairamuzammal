@@ -444,18 +444,33 @@ async function main() {
 
 ---
 
-### Featured Projects
+### Top Projects
 <sub>Hover any icon for details - click to open the repository</sub>
 
 <br />
 
 <p align="center">
   ${config.projects
-    .map((p, i) => {
+    .map((p, i) => ({ p, i }))
+    .filter(({ p }) => p.group !== 'utility')
+    .map(({ p, i }) => {
       const tip = esc(`${p.name} - ${p.subtitle}: ${p.tooltip}`);
-      return `<a href="${p.url}" title="${tip}">${pictureTag(`project-${i}`, p.name, '11.5%')}</a>`;
+      return `<a href="${p.url}" title="${tip}">${pictureTag(`project-${i}`, p.name, '13%')}</a>`;
     })
-    .join('\n  &nbsp;\n  ')}
+    .join('&nbsp;&nbsp;&nbsp;')}
+</p>
+
+### Utility Tools
+
+<p align="center">
+  ${config.projects
+    .map((p, i) => ({ p, i }))
+    .filter(({ p }) => p.group === 'utility')
+    .map(({ p, i }) => {
+      const tip = esc(`${p.name} - ${p.subtitle}: ${p.tooltip}`);
+      return `<a href="${p.url}" title="${tip}">${pictureTag(`project-${i}`, p.name, '13%')}</a>`;
+    })
+    .join('&nbsp;&nbsp;&nbsp;')}
 </p>
 
 ---
