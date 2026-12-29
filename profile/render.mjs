@@ -374,11 +374,7 @@ async function renderStreakSummary(data, theme) {
 }
 
 function pictureTag(name, alt, width = '100%') {
-  return `<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg" />
-  <img alt="${esc(alt)}" src="profile/cards/${name}-dark.svg" width="${width}" />
-</picture>`;
+  return `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg" /><img alt="${esc(alt)}" src="profile/cards/${name}-dark.svg" width="${width}" /></picture>`;
 }
 
 async function main() {
