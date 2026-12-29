@@ -142,14 +142,14 @@ function wrapSvg(w, h, theme, fontCss, body, { bordered = true, topAccent = fals
 }
 
 // ==========================================
-// PROJECT ICON (106 x 120) - Borderless large rounded icon + single clean title
+// PROJECT ICON (128 x 114) - Balanced borderless icon + built-in side spacing (no &nbsp; dots)
 // ==========================================
 async function renderProjectIcon(proj, idx, theme) {
-  const W = 106;
-  const H = 120;
-  const iconSize = 92;
+  const W = 128;
+  const H = 114;
+  const iconSize = 78;
   const iconX = (W - iconSize) / 2;
-  const iconY = 2;
+  const iconY = 6;
   const iconBuf = await fs.readFile(path.join(ROOT, proj.icon));
   const iconB64 = iconBuf.toString('base64');
 
@@ -159,31 +159,33 @@ async function renderProjectIcon(proj, idx, theme) {
   const body = `
     <defs>
       <clipPath id="${clipId}">
-        <rect x="${iconX}" y="${iconY}" width="${iconSize}" height="${iconSize}" rx="22"/>
+        <rect x="${iconX}" y="${iconY}" width="${iconSize}" height="${iconSize}" rx="19"/>
       </clipPath>
     </defs>
     <image href="data:image/png;base64,${iconB64}" x="${iconX}" y="${iconY}" width="${iconSize}" height="${iconSize}" clip-path="url(#${clipId})" preserveAspectRatio="xMidYMid slice"/>
-    <text x="${W / 2}" y="113" text-anchor="middle" class="mono" font-size="11.5" fill="${theme.fg}">${esc(proj.name)}</text>
+    <text x="${W / 2}" y="104" text-anchor="middle" class="mono" font-size="12.5" fill="${theme.fg}">${esc(proj.name)}</text>
   `;
 
   return wrapSvg(W, H, theme, fontCss, body, { bordered: false });
 }
 
 // ==========================================
-// TECH STACK (1280 x 214) - 2x8 Transparent grid with subtle blue icon wells
+// TECH STACK (1280 x 242) - Clean 2x8 larger icons + readable labels + blue underline
 // ==========================================
 async function renderStack(config, theme) {
   const W = 1280;
-  const H = 214;
+  const H = 242;
   const items = config.stack.slice(0, 16);
   const cols = 8;
-  const tileW = 146;
-  const tileH = 86;
+  const tileW = 150;
+  const tileH = 106;
   const gapX = 10;
   const gapY = 12;
   const totalW = cols * tileW + (cols - 1) * gapX;
   const startX = Math.round((W - totalW) / 2);
-  const startY = 16;
+  const startY = 10;
+  const iconScale = 1.55;
+  const iconHalf = (24 * iconScale) / 2;
 
   let textPool = '';
   const tiles = items.map((item, i) => {
@@ -196,12 +198,11 @@ async function renderStack(config, theme) {
     return `
       <g>
         <rect x="${x}" y="${y}" width="${tileW}" height="${tileH}" rx="10" fill="none" stroke="${theme.border}" stroke-width="1"/>
-        <rect x="${x + tileW - 14}" y="${y + 8}" width="5" height="5" rx="1.5" fill="${theme.accentSoft}" opacity="0.65"/>
-        <rect x="${x + tileW / 2 - 20}" y="${y + 11}" width="40" height="40" rx="10" fill="${theme.iconTint}"/>
-        <g transform="translate(${x + tileW / 2 - 12}, ${y + 19})">
+        <g transform="translate(${(x + tileW / 2 - iconHalf).toFixed(1)}, ${y + 18}) scale(${iconScale})">
           <path d="${d}" fill="${theme.accent}"/>
         </g>
-        <text x="${x + tileW / 2}" y="${y + 71}" text-anchor="middle" class="mono" font-size="11.5" fill="${theme.fg}">${esc(item.name)}</text>
+        <text x="${x + tileW / 2}" y="${y + 80}" text-anchor="middle" class="mono" font-size="15.5" fill="${theme.fg}">${esc(item.name)}</text>
+        <rect x="${x + tileW / 2 - 19}" y="${y + 90}" width="38" height="2.5" rx="1.25" fill="${theme.accentSoft}"/>
       </g>`;
   });
 
@@ -455,9 +456,9 @@ async function main() {
     .filter(({ p }) => p.group !== 'utility')
     .map(({ p, i }) => {
       const tip = esc(`${p.name} - ${p.subtitle}: ${p.tooltip}`);
-      return `<a href="${p.url}" title="${tip}">${pictureTag(`project-${i}`, p.name, '13%')}</a>`;
+      return `<a href="${p.url}" title="${tip}">${pictureTag(`project-${i}`, p.name, '13.5%')}</a>`;
     })
-    .join('&nbsp;&nbsp;&nbsp;')}
+    .join('')}
 </p>
 
 ### Utility Tools
@@ -468,9 +469,9 @@ async function main() {
     .filter(({ p }) => p.group === 'utility')
     .map(({ p, i }) => {
       const tip = esc(`${p.name} - ${p.subtitle}: ${p.tooltip}`);
-      return `<a href="${p.url}" title="${tip}">${pictureTag(`project-${i}`, p.name, '13%')}</a>`;
+      return `<a href="${p.url}" title="${tip}">${pictureTag(`project-${i}`, p.name, '13.5%')}</a>`;
     })
-    .join('&nbsp;&nbsp;&nbsp;')}
+    .join('')}
 </p>
 
 ---
